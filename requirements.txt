@@ -1,0 +1,6 @@
+requests
+pytesseract
+pillow
+reportlab
+python-docx
+tk
