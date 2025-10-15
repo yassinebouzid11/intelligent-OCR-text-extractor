@@ -5,7 +5,7 @@ The OCR Text Extractor is a Python project designed to extract text from images 
 
 ## Project Structure
 ```
-ocr_openrouter_agent/
+intelligent-OCR-text-extractor/
 │
 ├── main.py
 ├── requirements.txt
