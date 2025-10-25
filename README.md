@@ -15,9 +15,7 @@ intelligent-OCR-text-extractor/
 │   ├── agent_openrouter.py
 │   ├── file_utils.py
 │   └── config.py
-│
-├── input_images/
-└── output_texts/
+
 
 ```
 

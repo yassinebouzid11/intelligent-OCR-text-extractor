@@ -1,6 +1,6 @@
 import requests
 
-API_KEY = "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"  # Replace with your actual key
+API_KEY = "" 
 API_URL = "https://openrouter.ai/api/v1/chat/completions"
 
 def ask_openrouter(prompt: str) -> str:
@@ -11,13 +11,12 @@ def ask_openrouter(prompt: str) -> str:
     headers = {
         "Authorization": f"Bearer {API_KEY}",
         "Content-Type": "application/json",
-        # Optional but recommended: identify your app
         "HTTP-Referer": "http://localhost",
         "X-Title": "OCR Assistant"
     }
 
     data = {
-        "model": "mistralai/mistral-7b-instruct",  # ✅ free & lightweight model
+        "model": "mistralai/mistral-7b-instruct", 
         "messages": [
             {"role": "system", "content": "You are a helpful assistant that summarizes OCR text."},
             {"role": "user", "content": prompt}
@@ -31,7 +30,7 @@ def ask_openrouter(prompt: str) -> str:
         response.raise_for_status()
         result = response.json()
 
-        # Extract assistant reply
+
         choices = result.get("choices", [])
         if choices and "message" in choices[0]:
             return choices[0]["message"]["content"].strip()
